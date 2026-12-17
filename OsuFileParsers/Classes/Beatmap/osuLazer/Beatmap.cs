@@ -89,7 +89,7 @@ namespace ReplayParsers.Classes.Beatmap.osuLazer
         public bool DeletePending { get; set; }
         public string? Hash { get; set; }
         public bool Protected { get; set; }
-
+        public int OnlineOffset { get; set; }
     }
 
     public partial class RealmUser : IEmbeddedObject
